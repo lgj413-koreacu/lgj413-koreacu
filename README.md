@@ -7,14 +7,18 @@ My research interests are primarily related to personalized artificial intellige
 ### Personalized Federated Learning
 - ✨ **[ICCV'25] Class-Wise Federated Averaging for Efficient Personalization** [[project page](https://github.com/regulationLee/cwFedAvg)]
   - **Gyuejeong Lee**, Daeyoung Choi
-- ✨ **[AAAI'26 Accepted] Communication-Efficient Heterogeneous Federated Learning with Sparse Prototypes in Resource-Constrained Environments** [[project page](https://github.com/regulationLee/TinyProto)]
+- ✨ **[AAAI'26] Communication-Efficient Heterogeneous Federated Learning with Sparse Prototypes in Resource-Constrained Environments** [[project page](https://github.com/regulationLee/TinyProto)]
   - **Gyuejeong Lee**, Daeyoung Choi
-- **Heterogeneous Federated Learning with Prototype Alignment and Upscaling** [[project page](https://github.com/regulationLee/ProtoNorm)]
+- ✨ **[ECCV'26] Prototype Normalization: Optimizing Prototype Separation for Heterogeneous Federated Learning** [[project page](https://github.com/regulationLee/ProtoNorm)]
   - Daeyoung Choi, Jihwan Shin, **Gyuejeong Lee**
+- ✨ **[NeurIPS'26] Efficient Label Distribution Inference Attack and Defense on Classifier Weights in Federated Learning** [[project page](https://github.com/lgj413-koreacu/WLIA-RNR)]
+  - Daeyoung Choi, **Gyuejeong Lee**
  
 ### FL in Application
 - ✨ [Defence Science Journal] **Predictive Factor Analysis of Air-to-Air Engagement Outcomes Using Air Combat Manoeuvring Instrumentation Data** [[page](https://publications.drdo.gov.in/ojs/index.php/dsj/article/view/20014)]
   - **Gyuejeong Lee**, Yong-hwan Kim, Daeyoung Choi
+- ✨ [Applied Artificial Intelligence, Accepted] **Machine Learning-Based Artillery Muzzle Velocity Prediction Using Live-Fire Data**
+  - **Gyuejeong Lee**, Donghyun You, Daeyoung Choi
 
 ## Industry Experience
 - **Head of Research Institute, SAKAK Inc.(Jan 2024 - Fed 2026)**
